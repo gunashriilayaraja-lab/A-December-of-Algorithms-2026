@@ -1,12 +1,13 @@
 #include<stdio.h>
 void main()
 {
-    int max,min,i,nums[100],numsSize,t=0,c=0;
+    int max,min,i,numsSize,t=0,c=0;
     scanf("%d",&numsSize);
     for(i=1;i<numsSize;i++)
         {
             scanf("%d",&nums[i]);
         }
+    int nums[numsSize];
     max=nums[0];
         for(i=0;i<numsSize;i++)
         {
