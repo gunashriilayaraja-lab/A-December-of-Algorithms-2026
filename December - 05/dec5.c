@@ -1,7 +1,8 @@
 #include <stdio.h>
 void main() {
-    int i,j,n,t,d,a[100],t1=-1,t2=-1;
+    int i,j,n,t,d,t1=-1,t2=-1;
     scanf("%d%d%d",&n,&t,&d);
+    int a[n];
     for(i=0;i<n;i++)
         {
             scanf("%d", &a[i]);
